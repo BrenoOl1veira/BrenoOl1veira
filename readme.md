@@ -31,6 +31,47 @@ analytics-and-bi/              applied-data-science/          cloud-and-distribu
 cicd-and-dataops/
 ```
 
+## ■ PROJECTS
+
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <b>▸ <a href="https://github.com/BrenoOl1veira/retail-data-lake-platform">RETAIL DATA LAKE PLATFORM</a></b>
+      <p>End-to-end medallion platform with a blocking data quality gate, orchestration, infrastructure as code, an analytics API and a dashboard.</p>
+      <code>PySpark</code> <code>AWS</code> <code>Airflow</code> <code>Terraform</code>
+    </td>
+    <td valign="top" width="50%">
+      <b>▸ <a href="https://github.com/BrenoOl1veira/tuning-fisico-dw-postgresql">DATA WAREHOUSE PHYSICAL TUNING</a></b>
+      <p>Final project of my MBA in Data Engineering (UFRJ): indexes, partitioning and materialized views compared on 60 million rows.</p>
+      <code>PostgreSQL</code> <code>Python</code> <code>Star Schema Benchmark</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b>▸ <a href="https://github.com/BrenoOl1veira/fraude-streaming-kafka">STREAMING FRAUD DETECTION</a></b>
+      <p>Card transactions checked in real time, with a dead letter queue and safe replay after failures.</p>
+      <code>Kafka</code> <code>Python</code> <code>PostgreSQL</code>
+    </td>
+    <td valign="top">
+      <b>▸ <a href="https://github.com/BrenoOl1veira/clima-brasil-elt-dbt">BRAZIL WEATHER ELT</a></b>
+      <p>Daily weather for 12 state capitals, from a public API to tested, incremental dbt models.</p>
+      <code>dbt</code> <code>PostgreSQL</code> <code>Python</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b>▸ <a href="https://github.com/BrenoOl1veira/ecommerce-lakehouse-duckdb">E-COMMERCE LAKEHOUSE</a></b>
+      <p>Bronze, silver and gold layers on a laptop, with customer history (SCD type 2) and quarantine for invalid orders.</p>
+      <code>DuckDB</code> <code>Parquet</code> <code>Python</code>
+    </td>
+    <td valign="top">
+      <b>▸ <a href="https://github.com/BrenoOl1veira/protheus-impact-analyzer">PROTHEUS IMPACT ANALYZER</a></b>
+      <p>AI agent skill for impact analysis, code review and test generation on TOTVS Protheus code.</p>
+      <code>AdvPL</code> <code>TLPP</code> <code>AI agents</code>
+    </td>
+  </tr>
+</table>
+
 ## ■ STACK
 
 <p>
